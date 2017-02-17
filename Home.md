@@ -1,7 +1,7 @@
 A configurable visual-based autosplitter made by OsteHovel.
 Readme by Enmet.
 
-This is a manual that should help you out with basics of OsteSplitter.
+This is a manual that should help you out with basics of SMsplit.
 As of writing, the program is still in early . This program is also
 commonly referred to as ‘SMsplit’ as it was made for Super Metroid in mind.
 
